@@ -1,0 +1,6 @@
+{
+  "name": "Dreamz Fabrics & Garments",
+  "description": "Premium corporate website for Dreamz Fabrics & Garments specializing in uniform manufacturing and fabric sourcing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

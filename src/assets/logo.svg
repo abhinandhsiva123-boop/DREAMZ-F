@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" width="100%" height="100%">
+  <!-- Dark Royal Blue Background -->
+  <rect width="500" height="500" rx="40" fill="#0b1a30" />
+  
+  <!-- Red 'D' Outer Loop -->
+  <path d="M 170 130 C 130 200, 120 280, 170 310 C 230 330, 310 320, 335 240 C 350 180, 320 120, 280 120 C 240 120, 210 160, 210 160" 
+        fill="none" stroke="#d91d24" stroke-width="32" stroke-linecap="round" stroke-linejoin="round" />
+
+  <!-- Red 'D' Inner Swoosh detail -->
+  <path d="M 130 390 C 170 405, 230 405, 270 380 C 320 350, 350 290, 340 210" 
+        fill="none" stroke="#d91d24" stroke-width="26" stroke-linecap="round" />
+
+  <!-- Penguin Body Outer (Black) -->
+  <path d="M 230 130 C 200 130, 180 160, 180 200 C 180 250, 170 310, 180 370 C 185 390, 200 400, 210 400 L 270 400 C 280 400, 295 390, 300 370 C 310 310, 300 250, 300 200 C 300 160, 280 130, 250 130 Z" 
+        fill="#111115" />
+
+  <!-- Penguin Beak (Right side) -->
+  <path d="M 270 155 L 305 162 L 270 172 Z" fill="#ffffff" />
+
+  <!-- Penguin White Eye -->
+  <circle cx="250" cy="150" r="6" fill="#ffffff" />
+
+  <!-- Penguin White Belly -->
+  <path d="M 225 180 C 200 210, 195 320, 220 375 C 235 390, 260 390, 275 375 C 295 320, 290 210, 265 180 C 250 165, 235 165, 225 180 Z" 
+        fill="#ffffff" />
+
+  <!-- Penguin Inner Black Wing Curve -->
+  <path d="M 230 195 C 215 220, 210 320, 230 360 C 240 380, 255 380, 260 360 C 275 320, 270 220, 255 195 Z" 
+        fill="#111115" />
+  
+  <path d="M 235 210 C 225 230, 222 300, 238 340 C 245 355, 253 355, 256 340 C 265 300, 260 230, 250 210 Z" 
+        fill="#ffffff" />
+
+  <!-- Golden Crown -->
+  <g transform="translate(160, 30)">
+    <!-- Base Crown Body -->
+    <path d="M 15 80 L 165 80 L 180 25 L 130 50 L 90 10 L 50 50 L 0 25 Z" fill="url(#crownGrad)" />
+    <!-- Crown Jewels / Orbs -->
+    <circle cx="0" cy="22" r="10" fill="#fca5a5" />
+    <circle cx="50" cy="47" r="9" fill="#fca5a5" />
+    <circle cx="90" cy="7" r="12" fill="#fca5a5" />
+    <circle cx="130" cy="47" r="9" fill="#fca5a5" />
+    <circle cx="180" cy="22" r="10" fill="#fca5a5" />
+  </g>
+
+  <defs>
+    <linearGradient id="crownGrad" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#ff8c00" />
+      <stop offset="50%" stop-color="#ffa500" />
+      <stop offset="100%" stop-color="#ffd700" />
+    </linearGradient>
+  </defs>
+</svg>
